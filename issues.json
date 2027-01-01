@@ -15,6 +15,15 @@
     "date": "2026-12-17",
     "pdf": "https://raw.githubusercontent.com/AliAlmhanna/newspaper/main/issues/issue-2-_-_-_-_2.pdf",
     "pages": 4,
+    "current": false
+  },
+  {
+    "id": "3",
+    "number": 3,
+    "title": "العدد الثالث",
+    "date": "2026-12-31",
+    "pdf": "https://raw.githubusercontent.com/AliAlmhanna/newspaper/main/issues/issue-3-3.pdf",
+    "pages": 4,
     "current": true
   }
 ]
